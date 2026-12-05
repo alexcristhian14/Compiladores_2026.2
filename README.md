@@ -2,13 +2,17 @@
 
 Repositório destinado às atividades da disciplina **Compiladores e Paradigmas de Programação**, referente ao semestre **2026.2**.
 
-## Projeto
+# Projetos
+
+## Transpilador
 
 Este repositório contém os materiais e exemplos desenvolvidos para o projeto de um **transpilador**, cuja **linguagem de origem é Elixir**.
 
-Os exemplos de código têm como objetivo demonstrar os principais recursos e características da linguagem Elixir abordados durante o seminário, servindo como base para o desenvolvimento e análise da linguagem de origem do transpilador.
+Os exemplos demonstram os principais recursos e características da linguagem abordados durante o seminário, como tipos de dados, variáveis, pattern matching, expressões, operadores, estruturas condicionais, estruturas de repetição e recursão.
 
-Entre os conceitos apresentados estão tipos de dados, variáveis, pattern matching, expressões, operadores, estruturas condicionais, estruturas de repetição, recursão e outros recursos da linguagem.
+## Análise Léxica - Unidade 2
+
+Implementação de um programa em Elixir que utiliza expressões regulares para reconhecer padrões de nomes de autores em referências bibliográficas, conforme as regras definidas na Lista de Exercícios da 2ª Unidade.
 
 ## Estrutura do repositório
 
@@ -16,4 +20,7 @@ Entre os conceitos apresentados estão tipos de dados, variáveis, pattern match
 
 ├── README.md
 │
-└── exemplos-origem/ --> Códigos na linguagem Elixir
+├── exemplos-origem/ --> Códigos na linguagem Elixir
+│
+└── analise-lexica-unid2/ --> Analisador léxico de expressão regular (Unidade 2)
+```
