@@ -14,6 +14,24 @@ Os exemplos demonstram os principais recursos e características da linguagem ab
 
 Implementação de um programa em Elixir que utiliza expressões regulares para reconhecer padrões de nomes de autores em referências bibliográficas, conforme as regras definidas na Lista de Exercícios da 2ª Unidade.
 
+## Analisador Descendente (Unidade 2)
+
+Este projeto contém um analisador sintático descendente recursivo desenvolvido em **Elixir** como parte da disciplina de Compiladores (2026.2).
+
+### Estrutura
+
+- `analisador.exs` — código-fonte do analisador descendente.
+
+### Pré-requisitos
+
+- [Elixir](https://elixir-lang.org/install.html) instalado.
+
+### Como executar
+
+```bash
+elixir analisador.exs
+```
+
 ## Estrutura do repositório
 
 ```text
