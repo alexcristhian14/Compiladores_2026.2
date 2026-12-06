@@ -1,22 +1,36 @@
-# Analisador Descendente — Unidade 2
+# Analisador Sintático Descendente Recursivo
 
-Pasta do analisador sintático descendente recursivo desenvolvido em **Elixir** como parte da disciplina **Compiladores e Paradigmas de Programação (2026.2)**.
+Programa desenvolvido como parte da **Lista de Exercícios da 2ª Unidade** da disciplina de **Compiladores e Paradigmas de Programação**, abordando conceitos de **Análise Sintática** por meio de um analisador descendente recursivo.
 
-## Conteúdo
+## Tecnologias
+- Elixir
 
-- `analisador.exs` — código-fonte do analisador descendente.
+## Funcionalidades
 
-## Pré-requisitos
-
-- [Elixir](https://elixir-lang.org/install.html) instalado.
+O programa realiza a análise sintática descendente recursiva de cadeias de entrada, verificando se elas pertencem à gramática definida na atividade.
 
 ## Como executar
 
+**1.** Certifique-se de que o Elixir esteja instalado.
+
+Verifique a instalação:
+
 ```bash
-elixir analise-descend-2unid/analisador.exs
+elixir --version
 ```
 
-Ou, se estiver dentro desta pasta:
+**2.** Execute o programa na pasta do projeto:
 
 ```bash
 elixir analisador.exs
+```
+
+## Objetivo
+
+Aplicar técnicas de análise sintática descendente recursiva, utilizando Elixir para verificar se determinadas cadeias pertencem à linguagem definida na atividade.
+
+---
+
+**Disciplina:** Compiladores e Paradigmas de Programação  
+**Atividade:** Lista de Exercícios (2ª Unidade)  
+**Linguagem:** Elixir

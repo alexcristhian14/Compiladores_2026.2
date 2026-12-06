@@ -18,8 +18,6 @@ Implementação de um programa em Elixir que utiliza expressões regulares para 
 
 Implementação de um analisador sintático descendente recursivo em Elixir.
 
-Pasta: [`analise-descend-2unid/`](analise-descend-2unid/)
-
 ## Estrutura do repositório
 
 ```text
@@ -31,6 +29,4 @@ Pasta: [`analise-descend-2unid/`](analise-descend-2unid/)
 ├── analise-lexica-unid2/ --> Analisador léxico de expressão regular (Unidade 2)
 │
 └── analise-descend-2unid/ --> Analisador sintático descendente recursivo (Unidade 2)
-    ├── README.md   --> Instruções de uso do analisador
-    └── analisador.exs  --> Código-fonte do analisador descendente
 ```
